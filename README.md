@@ -1,2 +1,6 @@
-# Burmesestorytoons-
-This is novels and webtoon website 
+export default {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+}
